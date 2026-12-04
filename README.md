@@ -46,7 +46,7 @@ record says what each normally is.
 | `a` | `lira` | LIRA | [`bolt.tel`](https://github.com/propensive/lira/blob/main/bolt.tel) in `propensive/lira` |
 | `c` | `consequent-style` | Consequent Style | [`doc/rules/bolt.tel`](https://github.com/propensive/flare/blob/main/doc/rules/bolt.tel) in `propensive/flare` |
 | `f` | `pyrocosm` | Pyrocosm, and its tools | [`bolt.tel`](https://github.com/propensive/pyrocosm/blob/main/bolt.tel) in `propensive/pyrocosm` |
-| `o` | `orthant` | Orthant | [`bolt.tel`](https://github.com/propensive/orthant/blob/main/bolt.tel) in `propensive/orthant` |
+| `j` | `jiku` | Jiku | [`bolt.tel`](https://github.com/propensive/jiku/blob/main/bolt.tel) in `propensive/jiku` |
 | `p` | `proscala` | Proscala | [`mk/bolt-codes.tel`](https://github.com/propensive/proscala/blob/main/mk/bolt-codes.tel) in `propensive/proscala` |
 | `s` | `soundness` | Soundness | [`doc/errors/bolt.tel`](https://github.com/propensive/soundness/blob/main/doc/errors/bolt.tel) in `propensive/soundness` |
 | `t` | `tel` | TEL | [`spec/bolt.tel`](https://github.com/propensive/tel/blob/main/spec/bolt.tel) in `propensive/tel` |
