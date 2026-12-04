@@ -18,8 +18,8 @@ project f pyrocosm
   repository  https://github.com/propensive/pyrocosm
   path bolt.tel
 
-project o orthant
-  repository  https://github.com/propensive/orthant
+project j jiku
+  repository  https://github.com/propensive/jiku
   path bolt.tel
 
 project p proscala
